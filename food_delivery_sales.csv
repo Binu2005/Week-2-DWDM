@@ -1,0 +1,801 @@
+Restaurant,City,Country,Order_Type,Season,Date,Orders,Price_Per_Order,Revenue
+KFC,Lalitpur,Nepal,Dine-in,Q1,2024-01-01,23,1315,30245
+Dominos,Pokhara,Nepal,Dine-in,Q1,2024-01-02,28,686,19208
+KFC,Pokhara,Nepal,Dine-in,Q4,2024-01-03,7,1183,8281
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2024-01-04,5,899,4495
+Subway,Lalitpur,Nepal,Dine-in,Q3,2024-01-05,23,963,22149
+KFC,Pokhara,Nepal,Dine-in,Q2,2024-01-06,26,328,8528
+Subway,Bhaktapur,Nepal,Takeaway,Q2,2024-01-07,24,1222,29328
+Burger King,Kathmandu,Nepal,Dine-in,Q1,2024-01-08,25,214,5350
+Burger King,Pokhara,Nepal,Dine-in,Q3,2024-01-09,17,285,4845
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q2,2024-01-10,14,1327,18578
+Burger King,Kathmandu,Nepal,Delivery,Q3,2024-01-11,13,1459,18967
+Burger King,Kathmandu,Nepal,Delivery,Q4,2024-01-12,24,118,2832
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q2,2024-01-13,18,1162,20916
+Pizza Hut,Pokhara,Nepal,Takeaway,Q3,2024-01-14,13,1419,18447
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2024-01-15,15,748,11220
+Subway,Bhaktapur,Nepal,Takeaway,Q3,2024-01-16,22,651,14322
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2024-01-17,15,378,5670
+Pizza Hut,Pokhara,Nepal,Delivery,Q1,2024-01-18,24,904,21696
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q2,2024-01-19,8,466,3728
+Dominos,Lalitpur,Nepal,Takeaway,Q3,2024-01-20,24,384,9216
+Burger King,Kathmandu,Nepal,Dine-in,Q3,2024-01-21,17,1307,22219
+Subway,Lalitpur,Nepal,Delivery,Q2,2024-01-22,18,1204,21672
+KFC,Lalitpur,Nepal,Takeaway,Q2,2024-01-23,14,545,7630
+Dominos,Pokhara,Nepal,Takeaway,Q4,2024-01-24,26,724,18824
+KFC,Kathmandu,Nepal,Takeaway,Q1,2024-01-25,5,833,4165
+Dominos,Kathmandu,Nepal,Delivery,Q3,2024-01-26,2,873,1746
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q2,2024-01-27,2,1005,2010
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2024-01-28,28,1264,35392
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2024-01-29,9,862,7758
+Subway,Bhaktapur,Nepal,Delivery,Q1,2024-01-30,7,1056,7392
+Dominos,Lalitpur,Nepal,Dine-in,Q1,2024-01-31,15,1160,17400
+Dominos,Lalitpur,Nepal,Dine-in,Q3,2024-02-01,16,816,13056
+Dominos,Lalitpur,Nepal,Takeaway,Q1,2024-02-02,7,1495,10465
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2024-02-03,8,600,4800
+Subway,Kathmandu,Nepal,Dine-in,Q2,2024-02-04,23,558,12834
+KFC,Pokhara,Nepal,Delivery,Q3,2024-02-05,27,623,16821
+Burger King,Kathmandu,Nepal,Takeaway,Q1,2024-02-06,13,1434,18642
+Dominos,Kathmandu,Nepal,Delivery,Q2,2024-02-07,28,1247,34916
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q3,2024-02-08,26,783,20358
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-02-09,27,478,12906
+KFC,Lalitpur,Nepal,Dine-in,Q2,2024-02-10,2,1072,2144
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q3,2024-02-11,3,1333,3999
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2024-02-12,23,682,15686
+KFC,Kathmandu,Nepal,Delivery,Q1,2024-02-13,22,624,13728
+KFC,Bhaktapur,Nepal,Takeaway,Q2,2024-02-14,29,220,6380
+KFC,Bhaktapur,Nepal,Delivery,Q1,2024-02-15,14,970,13580
+KFC,Bhaktapur,Nepal,Delivery,Q4,2024-02-16,13,1057,13741
+Dominos,Kathmandu,Nepal,Takeaway,Q2,2024-02-17,15,237,3555
+Subway,Bhaktapur,Nepal,Takeaway,Q1,2024-02-18,18,619,11142
+Subway,Pokhara,Nepal,Takeaway,Q3,2024-02-19,14,916,12824
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2024-02-20,17,620,10540
+Dominos,Kathmandu,Nepal,Dine-in,Q2,2024-02-21,2,316,632
+Subway,Bhaktapur,Nepal,Delivery,Q4,2024-02-22,16,772,12352
+KFC,Bhaktapur,Nepal,Delivery,Q3,2024-02-23,3,276,828
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2024-02-24,12,879,10548
+Dominos,Kathmandu,Nepal,Takeaway,Q2,2024-02-25,17,441,7497
+Subway,Kathmandu,Nepal,Dine-in,Q2,2024-02-26,16,915,14640
+Burger King,Lalitpur,Nepal,Delivery,Q4,2024-02-27,3,585,1755
+Subway,Pokhara,Nepal,Delivery,Q2,2024-02-28,17,811,13787
+KFC,Kathmandu,Nepal,Delivery,Q1,2024-02-29,1,1499,1499
+Burger King,Lalitpur,Nepal,Dine-in,Q4,2024-03-01,5,996,4980
+KFC,Pokhara,Nepal,Delivery,Q1,2024-03-02,1,1123,1123
+Dominos,Kathmandu,Nepal,Dine-in,Q4,2024-03-03,16,1100,17600
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q2,2024-03-04,29,738,21402
+Burger King,Kathmandu,Nepal,Takeaway,Q3,2024-03-05,23,1363,31349
+Dominos,Pokhara,Nepal,Dine-in,Q3,2024-03-06,23,173,3979
+KFC,Pokhara,Nepal,Takeaway,Q4,2024-03-07,28,175,4900
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2024-03-08,17,597,10149
+Burger King,Lalitpur,Nepal,Takeaway,Q3,2024-03-09,12,895,10740
+Subway,Bhaktapur,Nepal,Delivery,Q4,2024-03-10,26,1342,34892
+Dominos,Kathmandu,Nepal,Takeaway,Q4,2024-03-11,9,645,5805
+Burger King,Bhaktapur,Nepal,Dine-in,Q3,2024-03-12,9,1356,12204
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2024-03-13,11,575,6325
+Pizza Hut,Kathmandu,Nepal,Delivery,Q1,2024-03-14,18,142,2556
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2024-03-15,16,1442,23072
+Burger King,Pokhara,Nepal,Takeaway,Q1,2024-03-16,17,1328,22576
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2024-03-17,18,835,15030
+Subway,Lalitpur,Nepal,Dine-in,Q4,2024-03-18,26,1110,28860
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2024-03-19,15,961,14415
+Burger King,Kathmandu,Nepal,Takeaway,Q1,2024-03-20,5,1281,6405
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2024-03-21,14,846,11844
+KFC,Bhaktapur,Nepal,Delivery,Q1,2024-03-22,15,1401,21015
+Subway,Bhaktapur,Nepal,Delivery,Q3,2024-03-23,1,454,454
+Subway,Bhaktapur,Nepal,Delivery,Q4,2024-03-24,8,902,7216
+Subway,Lalitpur,Nepal,Delivery,Q1,2024-03-25,11,866,9526
+Subway,Lalitpur,Nepal,Dine-in,Q3,2024-03-26,15,271,4065
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2024-03-27,28,1104,30912
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2024-03-28,1,609,609
+Subway,Lalitpur,Nepal,Takeaway,Q4,2024-03-29,5,1456,7280
+Burger King,Bhaktapur,Nepal,Delivery,Q2,2024-03-30,10,859,8590
+Dominos,Kathmandu,Nepal,Dine-in,Q2,2024-03-31,23,1204,27692
+Subway,Bhaktapur,Nepal,Takeaway,Q1,2024-04-01,17,1190,20230
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2024-04-02,19,375,7125
+KFC,Lalitpur,Nepal,Takeaway,Q2,2024-04-03,4,1060,4240
+Subway,Pokhara,Nepal,Delivery,Q4,2024-04-04,21,849,17829
+Dominos,Kathmandu,Nepal,Dine-in,Q2,2024-04-05,14,573,8022
+Subway,Lalitpur,Nepal,Delivery,Q3,2024-04-06,16,1292,20672
+Burger King,Kathmandu,Nepal,Dine-in,Q4,2024-04-07,17,549,9333
+Pizza Hut,Pokhara,Nepal,Dine-in,Q2,2024-04-08,9,314,2826
+Pizza Hut,Pokhara,Nepal,Delivery,Q1,2024-04-09,9,1205,10845
+Subway,Kathmandu,Nepal,Takeaway,Q4,2024-04-10,9,162,1458
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q4,2024-04-11,15,1483,22245
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2024-04-12,2,374,748
+Burger King,Bhaktapur,Nepal,Takeaway,Q2,2024-04-13,1,1017,1017
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q3,2024-04-14,16,1362,21792
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-04-15,22,552,12144
+Burger King,Bhaktapur,Nepal,Takeaway,Q2,2024-04-16,18,834,15012
+Subway,Lalitpur,Nepal,Takeaway,Q3,2024-04-17,5,1074,5370
+Dominos,Lalitpur,Nepal,Takeaway,Q3,2024-04-18,13,321,4173
+Dominos,Kathmandu,Nepal,Delivery,Q1,2024-04-19,25,623,15575
+Burger King,Pokhara,Nepal,Takeaway,Q3,2024-04-20,2,206,412
+Dominos,Bhaktapur,Nepal,Takeaway,Q2,2024-04-21,2,338,676
+Dominos,Lalitpur,Nepal,Delivery,Q2,2024-04-22,8,666,5328
+Subway,Lalitpur,Nepal,Takeaway,Q2,2024-04-23,10,1163,11630
+Dominos,Bhaktapur,Nepal,Takeaway,Q1,2024-04-24,21,974,20454
+Subway,Kathmandu,Nepal,Takeaway,Q4,2024-04-25,13,583,7579
+Pizza Hut,Kathmandu,Nepal,Delivery,Q3,2024-04-26,28,299,8372
+Dominos,Pokhara,Nepal,Dine-in,Q2,2024-04-27,29,187,5423
+Dominos,Kathmandu,Nepal,Dine-in,Q1,2024-04-28,14,858,12012
+Dominos,Lalitpur,Nepal,Delivery,Q3,2024-04-29,27,1308,35316
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2024-04-30,17,909,15453
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q1,2024-05-01,1,523,523
+Pizza Hut,Lalitpur,Nepal,Delivery,Q2,2024-05-02,29,455,13195
+Burger King,Kathmandu,Nepal,Delivery,Q2,2024-05-03,18,646,11628
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2024-05-04,9,1402,12618
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q3,2024-05-05,14,764,10696
+Dominos,Kathmandu,Nepal,Takeaway,Q1,2024-05-06,29,879,25491
+KFC,Pokhara,Nepal,Dine-in,Q1,2024-05-07,22,1190,26180
+KFC,Lalitpur,Nepal,Takeaway,Q3,2024-05-08,4,778,3112
+Pizza Hut,Pokhara,Nepal,Dine-in,Q2,2024-05-09,19,109,2071
+Burger King,Kathmandu,Nepal,Takeaway,Q3,2024-05-10,7,836,5852
+Pizza Hut,Pokhara,Nepal,Dine-in,Q3,2024-05-11,3,129,387
+KFC,Kathmandu,Nepal,Delivery,Q3,2024-05-12,28,710,19880
+Dominos,Bhaktapur,Nepal,Delivery,Q2,2024-05-13,24,1141,27384
+Dominos,Lalitpur,Nepal,Dine-in,Q2,2024-05-14,29,624,18096
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2024-05-15,9,1398,12582
+KFC,Pokhara,Nepal,Takeaway,Q3,2024-05-16,13,896,11648
+Subway,Pokhara,Nepal,Takeaway,Q3,2024-05-17,13,347,4511
+Burger King,Bhaktapur,Nepal,Takeaway,Q2,2024-05-18,6,402,2412
+Dominos,Lalitpur,Nepal,Dine-in,Q2,2024-05-19,3,955,2865
+Subway,Bhaktapur,Nepal,Dine-in,Q3,2024-05-20,20,716,14320
+Burger King,Kathmandu,Nepal,Delivery,Q4,2024-05-21,27,1094,29538
+Burger King,Kathmandu,Nepal,Dine-in,Q2,2024-05-22,26,188,4888
+Pizza Hut,Lalitpur,Nepal,Delivery,Q4,2024-05-23,27,1039,28053
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2024-05-24,23,436,10028
+Subway,Pokhara,Nepal,Delivery,Q3,2024-05-25,13,672,8736
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2024-05-26,20,431,8620
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q4,2024-05-27,6,580,3480
+Burger King,Bhaktapur,Nepal,Takeaway,Q3,2024-05-28,28,995,27860
+KFC,Bhaktapur,Nepal,Dine-in,Q4,2024-05-29,9,1219,10971
+KFC,Bhaktapur,Nepal,Takeaway,Q3,2024-05-30,7,427,2989
+KFC,Kathmandu,Nepal,Delivery,Q4,2024-05-31,26,445,11570
+Burger King,Lalitpur,Nepal,Delivery,Q3,2024-06-01,10,1118,11180
+Subway,Pokhara,Nepal,Takeaway,Q2,2024-06-02,8,610,4880
+KFC,Bhaktapur,Nepal,Delivery,Q3,2024-06-03,10,1145,11450
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-06-04,5,974,4870
+Burger King,Pokhara,Nepal,Delivery,Q2,2024-06-05,1,775,775
+Burger King,Pokhara,Nepal,Takeaway,Q3,2024-06-06,2,791,1582
+Subway,Pokhara,Nepal,Takeaway,Q2,2024-06-07,1,1209,1209
+Subway,Kathmandu,Nepal,Takeaway,Q2,2024-06-08,24,548,13152
+KFC,Pokhara,Nepal,Dine-in,Q4,2024-06-09,27,1016,27432
+Dominos,Bhaktapur,Nepal,Takeaway,Q3,2024-06-10,2,535,1070
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q2,2024-06-11,15,594,8910
+Subway,Kathmandu,Nepal,Dine-in,Q1,2024-06-12,27,671,18117
+KFC,Lalitpur,Nepal,Dine-in,Q3,2024-06-13,25,892,22300
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-06-14,20,805,16100
+KFC,Kathmandu,Nepal,Dine-in,Q1,2024-06-15,4,203,812
+KFC,Lalitpur,Nepal,Delivery,Q2,2024-06-16,4,1097,4388
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-06-17,3,767,2301
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2024-06-18,21,1170,24570
+Subway,Bhaktapur,Nepal,Dine-in,Q3,2024-06-19,4,324,1296
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2024-06-20,14,1190,16660
+Subway,Lalitpur,Nepal,Takeaway,Q3,2024-06-21,5,449,2245
+Subway,Lalitpur,Nepal,Dine-in,Q2,2024-06-22,4,618,2472
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2024-06-23,11,1379,15169
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-06-24,24,988,23712
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2024-06-25,3,357,1071
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q1,2024-06-26,2,916,1832
+Dominos,Lalitpur,Nepal,Delivery,Q1,2024-06-27,16,582,9312
+Dominos,Kathmandu,Nepal,Dine-in,Q2,2024-06-28,7,451,3157
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q3,2024-06-29,11,378,4158
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q4,2024-06-30,19,827,15713
+Dominos,Pokhara,Nepal,Delivery,Q4,2024-07-01,18,207,3726
+Burger King,Pokhara,Nepal,Dine-in,Q4,2024-07-02,12,373,4476
+KFC,Bhaktapur,Nepal,Takeaway,Q2,2024-07-03,24,1385,33240
+Burger King,Bhaktapur,Nepal,Delivery,Q4,2024-07-04,27,456,12312
+Dominos,Kathmandu,Nepal,Dine-in,Q4,2024-07-05,19,261,4959
+Burger King,Bhaktapur,Nepal,Takeaway,Q1,2024-07-06,8,1485,11880
+Subway,Lalitpur,Nepal,Takeaway,Q1,2024-07-07,5,852,4260
+Dominos,Lalitpur,Nepal,Takeaway,Q4,2024-07-08,1,775,775
+KFC,Kathmandu,Nepal,Dine-in,Q1,2024-07-09,27,985,26595
+KFC,Lalitpur,Nepal,Takeaway,Q3,2024-07-10,1,876,876
+Dominos,Kathmandu,Nepal,Delivery,Q3,2024-07-11,20,175,3500
+Subway,Kathmandu,Nepal,Dine-in,Q1,2024-07-12,24,351,8424
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q1,2024-07-13,26,1231,32006
+Subway,Bhaktapur,Nepal,Dine-in,Q3,2024-07-14,20,350,7000
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2024-07-15,21,160,3360
+KFC,Kathmandu,Nepal,Takeaway,Q4,2024-07-16,19,987,18753
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2024-07-17,28,123,3444
+Burger King,Lalitpur,Nepal,Delivery,Q2,2024-07-18,14,723,10122
+Burger King,Pokhara,Nepal,Delivery,Q4,2024-07-19,26,710,18460
+KFC,Kathmandu,Nepal,Delivery,Q1,2024-07-20,25,1270,31750
+KFC,Pokhara,Nepal,Delivery,Q1,2024-07-21,15,514,7710
+KFC,Bhaktapur,Nepal,Delivery,Q2,2024-07-22,16,524,8384
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q4,2024-07-23,28,886,24808
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2024-07-24,24,1127,27048
+Burger King,Lalitpur,Nepal,Delivery,Q4,2024-07-25,29,146,4234
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2024-07-26,19,282,5358
+Subway,Pokhara,Nepal,Delivery,Q4,2024-07-27,19,556,10564
+Subway,Pokhara,Nepal,Delivery,Q2,2024-07-28,22,671,14762
+Burger King,Pokhara,Nepal,Delivery,Q4,2024-07-29,23,1333,30659
+Subway,Pokhara,Nepal,Takeaway,Q3,2024-07-30,21,673,14133
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2024-07-31,15,522,7830
+KFC,Kathmandu,Nepal,Delivery,Q4,2024-08-01,13,689,8957
+Dominos,Lalitpur,Nepal,Dine-in,Q1,2024-08-02,17,279,4743
+Burger King,Pokhara,Nepal,Delivery,Q3,2024-08-03,6,610,3660
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q3,2024-08-04,27,389,10503
+Burger King,Pokhara,Nepal,Dine-in,Q3,2024-08-05,9,1283,11547
+Dominos,Pokhara,Nepal,Delivery,Q3,2024-08-06,1,1193,1193
+KFC,Bhaktapur,Nepal,Dine-in,Q1,2024-08-07,22,232,5104
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q4,2024-08-08,20,1254,25080
+Burger King,Pokhara,Nepal,Dine-in,Q2,2024-08-09,26,1259,32734
+KFC,Bhaktapur,Nepal,Takeaway,Q4,2024-08-10,10,394,3940
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2024-08-11,20,997,19940
+Dominos,Bhaktapur,Nepal,Takeaway,Q1,2024-08-12,15,309,4635
+Dominos,Pokhara,Nepal,Delivery,Q4,2024-08-13,9,129,1161
+Subway,Bhaktapur,Nepal,Takeaway,Q3,2024-08-14,28,717,20076
+Subway,Bhaktapur,Nepal,Takeaway,Q1,2024-08-15,10,707,7070
+Burger King,Lalitpur,Nepal,Dine-in,Q2,2024-08-16,28,1010,28280
+Dominos,Pokhara,Nepal,Dine-in,Q1,2024-08-17,19,1337,25403
+Pizza Hut,Pokhara,Nepal,Delivery,Q1,2024-08-18,28,1432,40096
+Dominos,Bhaktapur,Nepal,Takeaway,Q2,2024-08-19,23,970,22310
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q1,2024-08-20,23,791,18193
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q3,2024-08-21,25,1427,35675
+Pizza Hut,Pokhara,Nepal,Takeaway,Q4,2024-08-22,9,261,2349
+Burger King,Lalitpur,Nepal,Takeaway,Q1,2024-08-23,8,1370,10960
+Pizza Hut,Lalitpur,Nepal,Delivery,Q2,2024-08-24,9,1365,12285
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2024-08-25,14,632,8848
+Subway,Lalitpur,Nepal,Takeaway,Q3,2024-08-26,17,1079,18343
+KFC,Kathmandu,Nepal,Delivery,Q4,2024-08-27,13,541,7033
+Dominos,Pokhara,Nepal,Takeaway,Q3,2024-08-28,8,415,3320
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q3,2024-08-29,19,295,5605
+Burger King,Lalitpur,Nepal,Delivery,Q3,2024-08-30,20,1077,21540
+KFC,Lalitpur,Nepal,Takeaway,Q1,2024-08-31,28,389,10892
+KFC,Kathmandu,Nepal,Dine-in,Q3,2024-09-01,27,1324,35748
+KFC,Bhaktapur,Nepal,Delivery,Q4,2024-09-02,7,396,2772
+KFC,Bhaktapur,Nepal,Delivery,Q1,2024-09-03,12,456,5472
+Subway,Pokhara,Nepal,Takeaway,Q2,2024-09-04,10,136,1360
+KFC,Pokhara,Nepal,Delivery,Q1,2024-09-05,12,1036,12432
+Burger King,Pokhara,Nepal,Takeaway,Q3,2024-09-06,26,841,21866
+Pizza Hut,Lalitpur,Nepal,Delivery,Q2,2024-09-07,3,906,2718
+Dominos,Pokhara,Nepal,Delivery,Q3,2024-09-08,5,466,2330
+Burger King,Lalitpur,Nepal,Takeaway,Q2,2024-09-09,18,136,2448
+Burger King,Pokhara,Nepal,Takeaway,Q1,2024-09-10,28,1065,29820
+KFC,Bhaktapur,Nepal,Delivery,Q4,2024-09-11,20,1490,29800
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q1,2024-09-12,18,636,11448
+Subway,Pokhara,Nepal,Dine-in,Q4,2024-09-13,20,736,14720
+Burger King,Pokhara,Nepal,Takeaway,Q3,2024-09-14,29,547,15863
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-09-15,13,574,7462
+Subway,Kathmandu,Nepal,Dine-in,Q1,2024-09-16,19,186,3534
+Subway,Pokhara,Nepal,Takeaway,Q3,2024-09-17,25,277,6925
+Burger King,Pokhara,Nepal,Dine-in,Q4,2024-09-18,13,401,5213
+Burger King,Pokhara,Nepal,Takeaway,Q3,2024-09-19,15,165,2475
+Burger King,Pokhara,Nepal,Delivery,Q4,2024-09-20,24,899,21576
+Subway,Lalitpur,Nepal,Dine-in,Q2,2024-09-21,26,1149,29874
+Burger King,Kathmandu,Nepal,Takeaway,Q3,2024-09-22,12,664,7968
+Burger King,Pokhara,Nepal,Dine-in,Q4,2024-09-23,25,734,18350
+KFC,Bhaktapur,Nepal,Delivery,Q1,2024-09-24,18,450,8100
+Burger King,Kathmandu,Nepal,Dine-in,Q3,2024-09-25,25,853,21325
+Pizza Hut,Lalitpur,Nepal,Delivery,Q4,2024-09-26,17,110,1870
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q2,2024-09-27,9,605,5445
+Dominos,Kathmandu,Nepal,Delivery,Q2,2024-09-28,21,1379,28959
+KFC,Pokhara,Nepal,Dine-in,Q3,2024-09-29,28,369,10332
+Subway,Pokhara,Nepal,Takeaway,Q4,2024-09-30,25,1263,31575
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q2,2024-10-01,25,1156,28900
+Dominos,Pokhara,Nepal,Takeaway,Q1,2024-10-02,11,697,7667
+KFC,Pokhara,Nepal,Delivery,Q1,2024-10-03,16,819,13104
+KFC,Pokhara,Nepal,Takeaway,Q4,2024-10-04,20,884,17680
+Burger King,Bhaktapur,Nepal,Delivery,Q1,2024-10-05,8,929,7432
+Pizza Hut,Pokhara,Nepal,Delivery,Q2,2024-10-06,13,1190,15470
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q4,2024-10-07,28,543,15204
+KFC,Bhaktapur,Nepal,Takeaway,Q2,2024-10-08,6,1352,8112
+Dominos,Pokhara,Nepal,Dine-in,Q3,2024-10-09,13,287,3731
+Burger King,Kathmandu,Nepal,Takeaway,Q3,2024-10-10,6,1132,6792
+Burger King,Lalitpur,Nepal,Takeaway,Q3,2024-10-11,9,829,7461
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2024-10-12,28,502,14056
+KFC,Kathmandu,Nepal,Takeaway,Q4,2024-10-13,29,660,19140
+Dominos,Pokhara,Nepal,Delivery,Q4,2024-10-14,28,1011,28308
+KFC,Lalitpur,Nepal,Dine-in,Q3,2024-10-15,18,1363,24534
+Burger King,Lalitpur,Nepal,Takeaway,Q3,2024-10-16,12,985,11820
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q3,2024-10-17,27,1193,32211
+Subway,Bhaktapur,Nepal,Delivery,Q4,2024-10-18,19,1291,24529
+Burger King,Bhaktapur,Nepal,Delivery,Q2,2024-10-19,13,1247,16211
+Subway,Lalitpur,Nepal,Delivery,Q4,2024-10-20,19,382,7258
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2024-10-21,15,975,14625
+Pizza Hut,Pokhara,Nepal,Delivery,Q4,2024-10-22,23,1122,25806
+Burger King,Kathmandu,Nepal,Dine-in,Q2,2024-10-23,21,1140,23940
+Dominos,Kathmandu,Nepal,Takeaway,Q4,2024-10-24,1,739,739
+Subway,Bhaktapur,Nepal,Delivery,Q4,2024-10-25,24,267,6408
+KFC,Kathmandu,Nepal,Takeaway,Q3,2024-10-26,5,1042,5210
+KFC,Pokhara,Nepal,Takeaway,Q3,2024-10-27,4,985,3940
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2024-10-28,20,1411,28220
+KFC,Bhaktapur,Nepal,Takeaway,Q3,2024-10-29,2,930,1860
+Subway,Bhaktapur,Nepal,Delivery,Q1,2024-10-30,17,1474,25058
+KFC,Bhaktapur,Nepal,Dine-in,Q2,2024-10-31,11,513,5643
+Pizza Hut,Lalitpur,Nepal,Delivery,Q3,2024-11-01,22,1141,25102
+KFC,Kathmandu,Nepal,Delivery,Q4,2024-11-02,3,230,690
+Burger King,Lalitpur,Nepal,Delivery,Q4,2024-11-03,15,410,6150
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q3,2024-11-04,9,257,2313
+Subway,Pokhara,Nepal,Delivery,Q3,2024-11-05,4,1395,5580
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2024-11-06,13,1243,16159
+Subway,Kathmandu,Nepal,Takeaway,Q3,2024-11-07,14,247,3458
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q3,2024-11-08,18,505,9090
+KFC,Lalitpur,Nepal,Takeaway,Q3,2024-11-09,20,349,6980
+Subway,Lalitpur,Nepal,Takeaway,Q1,2024-11-10,20,136,2720
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2024-11-11,13,998,12974
+Dominos,Kathmandu,Nepal,Takeaway,Q3,2024-11-12,1,575,575
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2024-11-13,13,470,6110
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q2,2024-11-14,12,253,3036
+Pizza Hut,Lalitpur,Nepal,Delivery,Q2,2024-11-15,8,798,6384
+Subway,Pokhara,Nepal,Takeaway,Q4,2024-11-16,4,936,3744
+Burger King,Bhaktapur,Nepal,Takeaway,Q2,2024-11-17,12,1463,17556
+Pizza Hut,Pokhara,Nepal,Delivery,Q4,2024-11-18,29,987,28623
+KFC,Bhaktapur,Nepal,Dine-in,Q2,2024-11-19,12,156,1872
+Burger King,Kathmandu,Nepal,Takeaway,Q3,2024-11-20,20,1163,23260
+Subway,Kathmandu,Nepal,Takeaway,Q2,2024-11-21,16,1021,16336
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q2,2024-11-22,16,945,15120
+Dominos,Pokhara,Nepal,Dine-in,Q3,2024-11-23,23,1326,30498
+Pizza Hut,Pokhara,Nepal,Dine-in,Q3,2024-11-24,2,1406,2812
+Dominos,Kathmandu,Nepal,Takeaway,Q4,2024-11-25,6,609,3654
+Burger King,Pokhara,Nepal,Delivery,Q1,2024-11-26,22,995,21890
+Subway,Kathmandu,Nepal,Takeaway,Q2,2024-11-27,23,1014,23322
+Burger King,Pokhara,Nepal,Delivery,Q1,2024-11-28,18,1058,19044
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2024-11-29,28,561,15708
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q4,2024-11-30,23,1130,25990
+Burger King,Lalitpur,Nepal,Takeaway,Q2,2024-12-01,2,603,1206
+Dominos,Bhaktapur,Nepal,Takeaway,Q1,2024-12-02,2,546,1092
+Burger King,Bhaktapur,Nepal,Takeaway,Q3,2024-12-03,17,946,16082
+Dominos,Lalitpur,Nepal,Dine-in,Q2,2024-12-04,25,513,12825
+Subway,Pokhara,Nepal,Dine-in,Q3,2024-12-05,11,1204,13244
+Dominos,Bhaktapur,Nepal,Dine-in,Q3,2024-12-06,25,693,17325
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q3,2024-12-07,21,957,20097
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q2,2024-12-08,7,853,5971
+Dominos,Lalitpur,Nepal,Delivery,Q2,2024-12-09,26,972,25272
+Pizza Hut,Kathmandu,Nepal,Delivery,Q2,2024-12-10,7,1080,7560
+Subway,Pokhara,Nepal,Delivery,Q3,2024-12-11,19,1032,19608
+Burger King,Bhaktapur,Nepal,Takeaway,Q1,2024-12-12,2,334,668
+Dominos,Lalitpur,Nepal,Takeaway,Q1,2024-12-13,11,1026,11286
+KFC,Lalitpur,Nepal,Delivery,Q4,2024-12-14,20,810,16200
+Pizza Hut,Lalitpur,Nepal,Delivery,Q4,2024-12-15,24,780,18720
+Pizza Hut,Pokhara,Nepal,Delivery,Q1,2024-12-16,1,395,395
+Burger King,Kathmandu,Nepal,Dine-in,Q3,2024-12-17,27,431,11637
+Burger King,Kathmandu,Nepal,Delivery,Q2,2024-12-18,8,1060,8480
+Dominos,Pokhara,Nepal,Takeaway,Q3,2024-12-19,18,1296,23328
+KFC,Kathmandu,Nepal,Takeaway,Q2,2024-12-20,11,109,1199
+Subway,Bhaktapur,Nepal,Delivery,Q3,2024-12-21,26,687,17862
+KFC,Pokhara,Nepal,Takeaway,Q3,2024-12-22,13,950,12350
+KFC,Lalitpur,Nepal,Takeaway,Q4,2024-12-23,29,1259,36511
+KFC,Pokhara,Nepal,Takeaway,Q1,2024-12-24,16,748,11968
+Subway,Bhaktapur,Nepal,Delivery,Q2,2024-12-25,24,1331,31944
+Burger King,Lalitpur,Nepal,Takeaway,Q1,2024-12-26,15,408,6120
+Subway,Lalitpur,Nepal,Dine-in,Q3,2024-12-27,18,894,16092
+Burger King,Kathmandu,Nepal,Delivery,Q3,2024-12-28,7,558,3906
+Subway,Kathmandu,Nepal,Delivery,Q4,2024-12-29,13,1070,13910
+KFC,Kathmandu,Nepal,Takeaway,Q4,2024-12-30,19,127,2413
+Subway,Kathmandu,Nepal,Delivery,Q3,2024-12-31,27,449,12123
+Burger King,Bhaktapur,Nepal,Takeaway,Q2,2025-01-01,16,983,15728
+Burger King,Bhaktapur,Nepal,Dine-in,Q2,2025-01-02,22,1083,23826
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2025-01-03,23,396,9108
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q4,2025-01-04,6,317,1902
+KFC,Kathmandu,Nepal,Takeaway,Q1,2025-01-05,5,1142,5710
+Subway,Kathmandu,Nepal,Takeaway,Q1,2025-01-06,25,1230,30750
+KFC,Lalitpur,Nepal,Dine-in,Q3,2025-01-07,25,1266,31650
+Burger King,Lalitpur,Nepal,Takeaway,Q1,2025-01-08,3,190,570
+Subway,Pokhara,Nepal,Dine-in,Q3,2025-01-09,14,1361,19054
+KFC,Kathmandu,Nepal,Delivery,Q4,2025-01-10,23,641,14743
+KFC,Pokhara,Nepal,Takeaway,Q1,2025-01-11,18,391,7038
+Burger King,Kathmandu,Nepal,Dine-in,Q1,2025-01-12,17,990,16830
+Burger King,Kathmandu,Nepal,Dine-in,Q3,2025-01-13,11,635,6985
+KFC,Lalitpur,Nepal,Delivery,Q4,2025-01-14,13,1465,19045
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2025-01-15,14,1113,15582
+Dominos,Bhaktapur,Nepal,Takeaway,Q1,2025-01-16,15,1204,18060
+KFC,Lalitpur,Nepal,Takeaway,Q3,2025-01-17,13,743,9659
+Subway,Pokhara,Nepal,Dine-in,Q1,2025-01-18,10,446,4460
+Dominos,Lalitpur,Nepal,Dine-in,Q1,2025-01-19,4,1477,5908
+Pizza Hut,Pokhara,Nepal,Dine-in,Q3,2025-01-20,3,1038,3114
+KFC,Kathmandu,Nepal,Delivery,Q4,2025-01-21,13,571,7423
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q3,2025-01-22,20,1357,27140
+KFC,Kathmandu,Nepal,Dine-in,Q2,2025-01-23,19,141,2679
+Dominos,Lalitpur,Nepal,Takeaway,Q2,2025-01-24,10,769,7690
+Subway,Bhaktapur,Nepal,Delivery,Q2,2025-01-25,25,558,13950
+Subway,Bhaktapur,Nepal,Delivery,Q3,2025-01-26,4,610,2440
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q1,2025-01-27,20,346,6920
+Pizza Hut,Lalitpur,Nepal,Delivery,Q4,2025-01-28,23,411,9453
+KFC,Lalitpur,Nepal,Takeaway,Q3,2025-01-29,4,703,2812
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q4,2025-01-30,9,426,3834
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q3,2025-01-31,25,1382,34550
+Dominos,Bhaktapur,Nepal,Dine-in,Q2,2025-02-01,9,438,3942
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2025-02-02,16,978,15648
+KFC,Bhaktapur,Nepal,Dine-in,Q1,2025-02-03,6,1328,7968
+Dominos,Pokhara,Nepal,Takeaway,Q4,2025-02-04,29,410,11890
+Subway,Kathmandu,Nepal,Delivery,Q1,2025-02-05,26,868,22568
+Subway,Lalitpur,Nepal,Dine-in,Q1,2025-02-06,29,619,17951
+Burger King,Bhaktapur,Nepal,Takeaway,Q1,2025-02-07,25,1258,31450
+Burger King,Pokhara,Nepal,Dine-in,Q2,2025-02-08,3,1123,3369
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2025-02-09,14,1482,20748
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2025-02-10,2,491,982
+Burger King,Lalitpur,Nepal,Takeaway,Q3,2025-02-11,14,1297,18158
+Dominos,Kathmandu,Nepal,Takeaway,Q4,2025-02-12,13,228,2964
+KFC,Bhaktapur,Nepal,Dine-in,Q4,2025-02-13,12,1189,14268
+Dominos,Lalitpur,Nepal,Dine-in,Q3,2025-02-14,16,1190,19040
+Subway,Kathmandu,Nepal,Takeaway,Q2,2025-02-15,26,1046,27196
+Subway,Kathmandu,Nepal,Takeaway,Q4,2025-02-16,15,1064,15960
+Dominos,Pokhara,Nepal,Delivery,Q3,2025-02-17,2,1269,2538
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q2,2025-02-18,7,442,3094
+Subway,Pokhara,Nepal,Delivery,Q2,2025-02-19,26,1386,36036
+Dominos,Pokhara,Nepal,Dine-in,Q3,2025-02-20,21,626,13146
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2025-02-21,4,1338,5352
+KFC,Lalitpur,Nepal,Dine-in,Q1,2025-02-22,28,659,18452
+Dominos,Pokhara,Nepal,Takeaway,Q3,2025-02-23,29,961,27869
+KFC,Bhaktapur,Nepal,Takeaway,Q3,2025-02-24,18,730,13140
+Pizza Hut,Pokhara,Nepal,Takeaway,Q1,2025-02-25,28,709,19852
+Dominos,Lalitpur,Nepal,Takeaway,Q4,2025-02-26,29,898,26042
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q1,2025-02-27,4,163,652
+Subway,Kathmandu,Nepal,Dine-in,Q1,2025-02-28,26,996,25896
+KFC,Lalitpur,Nepal,Delivery,Q3,2025-03-01,29,1092,31668
+KFC,Lalitpur,Nepal,Delivery,Q4,2025-03-02,22,644,14168
+Subway,Kathmandu,Nepal,Delivery,Q1,2025-03-03,15,710,10650
+Dominos,Kathmandu,Nepal,Delivery,Q2,2025-03-04,22,970,21340
+Burger King,Bhaktapur,Nepal,Takeaway,Q1,2025-03-05,8,860,6880
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2025-03-06,6,1086,6516
+KFC,Lalitpur,Nepal,Delivery,Q1,2025-03-07,21,492,10332
+Dominos,Bhaktapur,Nepal,Delivery,Q4,2025-03-08,7,1433,10031
+KFC,Pokhara,Nepal,Dine-in,Q3,2025-03-09,13,716,9308
+KFC,Pokhara,Nepal,Delivery,Q3,2025-03-10,3,986,2958
+Pizza Hut,Pokhara,Nepal,Dine-in,Q2,2025-03-11,4,750,3000
+Burger King,Pokhara,Nepal,Dine-in,Q2,2025-03-12,22,413,9086
+Dominos,Pokhara,Nepal,Dine-in,Q3,2025-03-13,28,1154,32312
+KFC,Kathmandu,Nepal,Delivery,Q2,2025-03-14,9,337,3033
+Dominos,Bhaktapur,Nepal,Takeaway,Q2,2025-03-15,6,270,1620
+Dominos,Pokhara,Nepal,Delivery,Q2,2025-03-16,4,102,408
+Dominos,Kathmandu,Nepal,Takeaway,Q4,2025-03-17,29,923,26767
+Burger King,Kathmandu,Nepal,Delivery,Q3,2025-03-18,8,350,2800
+Subway,Lalitpur,Nepal,Delivery,Q2,2025-03-19,13,445,5785
+Burger King,Lalitpur,Nepal,Takeaway,Q1,2025-03-20,21,1060,22260
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2025-03-21,21,475,9975
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2025-03-22,8,242,1936
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q2,2025-03-23,14,999,13986
+Burger King,Bhaktapur,Nepal,Takeaway,Q1,2025-03-24,9,687,6183
+Dominos,Kathmandu,Nepal,Delivery,Q4,2025-03-25,28,569,15932
+Burger King,Pokhara,Nepal,Delivery,Q3,2025-03-26,20,1204,24080
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q3,2025-03-27,16,890,14240
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q2,2025-03-28,8,690,5520
+Burger King,Kathmandu,Nepal,Delivery,Q3,2025-03-29,14,844,11816
+Dominos,Pokhara,Nepal,Takeaway,Q2,2025-03-30,8,1057,8456
+Dominos,Lalitpur,Nepal,Takeaway,Q1,2025-03-31,3,1057,3171
+KFC,Pokhara,Nepal,Delivery,Q4,2025-04-01,20,1359,27180
+Dominos,Lalitpur,Nepal,Takeaway,Q2,2025-04-02,27,1340,36180
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2025-04-03,2,350,700
+Dominos,Kathmandu,Nepal,Dine-in,Q2,2025-04-04,5,1357,6785
+Subway,Pokhara,Nepal,Takeaway,Q3,2025-04-05,28,214,5992
+Subway,Lalitpur,Nepal,Dine-in,Q1,2025-04-06,16,1086,17376
+KFC,Bhaktapur,Nepal,Takeaway,Q4,2025-04-07,16,253,4048
+KFC,Kathmandu,Nepal,Dine-in,Q3,2025-04-08,6,1489,8934
+Dominos,Kathmandu,Nepal,Delivery,Q3,2025-04-09,27,278,7506
+Dominos,Pokhara,Nepal,Delivery,Q1,2025-04-10,12,871,10452
+Subway,Pokhara,Nepal,Dine-in,Q3,2025-04-11,22,1167,25674
+KFC,Lalitpur,Nepal,Delivery,Q3,2025-04-12,14,1280,17920
+KFC,Lalitpur,Nepal,Takeaway,Q1,2025-04-13,15,1056,15840
+Dominos,Bhaktapur,Nepal,Dine-in,Q1,2025-04-14,12,1178,14136
+Pizza Hut,Pokhara,Nepal,Dine-in,Q4,2025-04-15,2,223,446
+Pizza Hut,Pokhara,Nepal,Delivery,Q2,2025-04-16,20,929,18580
+Pizza Hut,Pokhara,Nepal,Dine-in,Q3,2025-04-17,14,532,7448
+KFC,Pokhara,Nepal,Delivery,Q3,2025-04-18,18,845,15210
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2025-04-19,26,1316,34216
+Pizza Hut,Lalitpur,Nepal,Delivery,Q3,2025-04-20,15,1299,19485
+Dominos,Bhaktapur,Nepal,Delivery,Q3,2025-04-21,5,499,2495
+Dominos,Lalitpur,Nepal,Takeaway,Q1,2025-04-22,10,881,8810
+Burger King,Lalitpur,Nepal,Takeaway,Q3,2025-04-23,27,562,15174
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q3,2025-04-24,16,1057,16912
+Subway,Lalitpur,Nepal,Delivery,Q2,2025-04-25,14,1280,17920
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2025-04-26,27,199,5373
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2025-04-27,2,709,1418
+Pizza Hut,Kathmandu,Nepal,Delivery,Q2,2025-04-28,25,447,11175
+Pizza Hut,Pokhara,Nepal,Takeaway,Q3,2025-04-29,10,952,9520
+Dominos,Lalitpur,Nepal,Delivery,Q3,2025-04-30,17,682,11594
+Dominos,Bhaktapur,Nepal,Takeaway,Q2,2025-05-01,12,799,9588
+Pizza Hut,Lalitpur,Nepal,Delivery,Q2,2025-05-02,22,277,6094
+Burger King,Kathmandu,Nepal,Dine-in,Q3,2025-05-03,9,1162,10458
+Burger King,Bhaktapur,Nepal,Takeaway,Q4,2025-05-04,19,1430,27170
+Pizza Hut,Lalitpur,Nepal,Delivery,Q3,2025-05-05,27,194,5238
+Subway,Pokhara,Nepal,Takeaway,Q3,2025-05-06,10,883,8830
+Dominos,Lalitpur,Nepal,Takeaway,Q4,2025-05-07,9,1216,10944
+KFC,Lalitpur,Nepal,Delivery,Q1,2025-05-08,2,924,1848
+Subway,Lalitpur,Nepal,Dine-in,Q4,2025-05-09,2,898,1796
+Dominos,Pokhara,Nepal,Takeaway,Q4,2025-05-10,10,1355,13550
+KFC,Pokhara,Nepal,Delivery,Q4,2025-05-11,18,807,14526
+Burger King,Bhaktapur,Nepal,Dine-in,Q2,2025-05-12,3,687,2061
+Burger King,Kathmandu,Nepal,Delivery,Q3,2025-05-13,20,271,5420
+Dominos,Lalitpur,Nepal,Delivery,Q1,2025-05-14,3,1168,3504
+Dominos,Kathmandu,Nepal,Takeaway,Q1,2025-05-15,22,1047,23034
+KFC,Bhaktapur,Nepal,Delivery,Q1,2025-05-16,6,194,1164
+Burger King,Pokhara,Nepal,Delivery,Q4,2025-05-17,11,1231,13541
+Subway,Bhaktapur,Nepal,Dine-in,Q3,2025-05-18,11,164,1804
+Burger King,Pokhara,Nepal,Takeaway,Q2,2025-05-19,21,1177,24717
+KFC,Lalitpur,Nepal,Delivery,Q2,2025-05-20,18,1240,22320
+Burger King,Kathmandu,Nepal,Takeaway,Q3,2025-05-21,10,840,8400
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2025-05-22,29,279,8091
+Burger King,Pokhara,Nepal,Dine-in,Q4,2025-05-23,20,654,13080
+Subway,Pokhara,Nepal,Delivery,Q1,2025-05-24,7,345,2415
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q3,2025-05-25,24,600,14400
+Subway,Kathmandu,Nepal,Delivery,Q3,2025-05-26,27,964,26028
+Subway,Kathmandu,Nepal,Takeaway,Q1,2025-05-27,25,1181,29525
+Dominos,Pokhara,Nepal,Takeaway,Q2,2025-05-28,18,499,8982
+Burger King,Lalitpur,Nepal,Dine-in,Q3,2025-05-29,25,1478,36950
+Burger King,Lalitpur,Nepal,Delivery,Q3,2025-05-30,11,1269,13959
+Dominos,Lalitpur,Nepal,Takeaway,Q1,2025-05-31,16,427,6832
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2025-06-01,7,1187,8309
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q2,2025-06-02,23,1334,30682
+KFC,Pokhara,Nepal,Takeaway,Q2,2025-06-03,1,1359,1359
+Burger King,Pokhara,Nepal,Delivery,Q4,2025-06-04,10,1488,14880
+Subway,Lalitpur,Nepal,Delivery,Q2,2025-06-05,11,227,2497
+Pizza Hut,Pokhara,Nepal,Delivery,Q2,2025-06-06,10,1373,13730
+Subway,Kathmandu,Nepal,Delivery,Q1,2025-06-07,11,1011,11121
+Subway,Bhaktapur,Nepal,Dine-in,Q4,2025-06-08,8,1310,10480
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q4,2025-06-09,27,1437,38799
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2025-06-10,12,392,4704
+Burger King,Pokhara,Nepal,Takeaway,Q1,2025-06-11,19,553,10507
+KFC,Pokhara,Nepal,Takeaway,Q3,2025-06-12,20,123,2460
+Subway,Lalitpur,Nepal,Takeaway,Q2,2025-06-13,11,1304,14344
+Subway,Lalitpur,Nepal,Takeaway,Q3,2025-06-14,26,872,22672
+Pizza Hut,Pokhara,Nepal,Dine-in,Q2,2025-06-15,29,1089,31581
+KFC,Bhaktapur,Nepal,Delivery,Q2,2025-06-16,27,908,24516
+Subway,Kathmandu,Nepal,Delivery,Q4,2025-06-17,4,1468,5872
+Pizza Hut,Pokhara,Nepal,Dine-in,Q4,2025-06-18,2,341,682
+Burger King,Kathmandu,Nepal,Dine-in,Q1,2025-06-19,19,369,7011
+Burger King,Kathmandu,Nepal,Dine-in,Q1,2025-06-20,5,394,1970
+Dominos,Kathmandu,Nepal,Dine-in,Q3,2025-06-21,16,1180,18880
+Dominos,Kathmandu,Nepal,Delivery,Q3,2025-06-22,3,948,2844
+Burger King,Lalitpur,Nepal,Dine-in,Q2,2025-06-23,21,610,12810
+Pizza Hut,Pokhara,Nepal,Delivery,Q2,2025-06-24,24,860,20640
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q4,2025-06-25,8,587,4696
+Dominos,Kathmandu,Nepal,Takeaway,Q3,2025-06-26,26,1365,35490
+KFC,Bhaktapur,Nepal,Dine-in,Q1,2025-06-27,3,387,1161
+Burger King,Pokhara,Nepal,Delivery,Q1,2025-06-28,21,1459,30639
+KFC,Kathmandu,Nepal,Takeaway,Q4,2025-06-29,17,694,11798
+Dominos,Lalitpur,Nepal,Takeaway,Q2,2025-06-30,23,1080,24840
+KFC,Bhaktapur,Nepal,Dine-in,Q1,2025-07-01,3,896,2688
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q3,2025-07-02,27,1367,36909
+Subway,Bhaktapur,Nepal,Dine-in,Q3,2025-07-03,23,996,22908
+Subway,Bhaktapur,Nepal,Delivery,Q2,2025-07-04,29,983,28507
+KFC,Kathmandu,Nepal,Delivery,Q4,2025-07-05,29,828,24012
+Subway,Lalitpur,Nepal,Delivery,Q1,2025-07-06,8,1087,8696
+KFC,Bhaktapur,Nepal,Delivery,Q2,2025-07-07,10,1198,11980
+Burger King,Lalitpur,Nepal,Dine-in,Q3,2025-07-08,23,405,9315
+Dominos,Kathmandu,Nepal,Takeaway,Q1,2025-07-09,21,381,8001
+KFC,Pokhara,Nepal,Delivery,Q2,2025-07-10,15,584,8760
+Pizza Hut,Lalitpur,Nepal,Delivery,Q4,2025-07-11,14,1196,16744
+Dominos,Kathmandu,Nepal,Delivery,Q3,2025-07-12,25,856,21400
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2025-07-13,1,1047,1047
+Subway,Pokhara,Nepal,Delivery,Q4,2025-07-14,6,343,2058
+Burger King,Lalitpur,Nepal,Takeaway,Q1,2025-07-15,6,572,3432
+Subway,Bhaktapur,Nepal,Delivery,Q1,2025-07-16,23,296,6808
+Burger King,Kathmandu,Nepal,Takeaway,Q1,2025-07-17,7,1218,8526
+KFC,Kathmandu,Nepal,Takeaway,Q1,2025-07-18,16,513,8208
+Dominos,Kathmandu,Nepal,Dine-in,Q2,2025-07-19,18,960,17280
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q4,2025-07-20,26,754,19604
+KFC,Lalitpur,Nepal,Delivery,Q4,2025-07-21,5,1416,7080
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2025-07-22,6,672,4032
+Burger King,Kathmandu,Nepal,Delivery,Q3,2025-07-23,18,1271,22878
+Pizza Hut,Pokhara,Nepal,Takeaway,Q2,2025-07-24,25,253,6325
+Subway,Lalitpur,Nepal,Delivery,Q2,2025-07-25,22,773,17006
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2025-07-26,21,828,17388
+Burger King,Lalitpur,Nepal,Delivery,Q3,2025-07-27,8,548,4384
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q3,2025-07-28,8,227,1816
+Dominos,Bhaktapur,Nepal,Delivery,Q3,2025-07-29,28,387,10836
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2025-07-30,14,959,13426
+Dominos,Pokhara,Nepal,Delivery,Q4,2025-07-31,17,1048,17816
+KFC,Kathmandu,Nepal,Takeaway,Q1,2025-08-01,23,105,2415
+Dominos,Kathmandu,Nepal,Delivery,Q4,2025-08-02,6,960,5760
+KFC,Pokhara,Nepal,Delivery,Q3,2025-08-03,3,816,2448
+Burger King,Kathmandu,Nepal,Delivery,Q1,2025-08-04,1,527,527
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q2,2025-08-05,18,973,17514
+Burger King,Kathmandu,Nepal,Takeaway,Q1,2025-08-06,29,809,23461
+Subway,Pokhara,Nepal,Dine-in,Q2,2025-08-07,17,1235,20995
+Burger King,Kathmandu,Nepal,Dine-in,Q2,2025-08-08,19,1009,19171
+Burger King,Pokhara,Nepal,Dine-in,Q3,2025-08-09,14,1213,16982
+Subway,Lalitpur,Nepal,Dine-in,Q1,2025-08-10,6,1215,7290
+Subway,Pokhara,Nepal,Delivery,Q2,2025-08-11,2,633,1266
+Burger King,Pokhara,Nepal,Delivery,Q2,2025-08-12,6,653,3918
+Subway,Bhaktapur,Nepal,Dine-in,Q1,2025-08-13,11,1389,15279
+Burger King,Kathmandu,Nepal,Dine-in,Q2,2025-08-14,26,1361,35386
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2025-08-15,24,959,23016
+Subway,Lalitpur,Nepal,Takeaway,Q1,2025-08-16,19,440,8360
+KFC,Kathmandu,Nepal,Takeaway,Q4,2025-08-17,3,1070,3210
+Subway,Bhaktapur,Nepal,Delivery,Q2,2025-08-18,28,220,6160
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2025-08-19,17,311,5287
+KFC,Kathmandu,Nepal,Dine-in,Q3,2025-08-20,19,934,17746
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q3,2025-08-21,23,605,13915
+Subway,Bhaktapur,Nepal,Dine-in,Q1,2025-08-22,9,193,1737
+Subway,Kathmandu,Nepal,Takeaway,Q2,2025-08-23,13,579,7527
+Burger King,Lalitpur,Nepal,Takeaway,Q2,2025-08-24,24,735,17640
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q3,2025-08-25,11,1249,13739
+Subway,Pokhara,Nepal,Delivery,Q1,2025-08-26,3,1469,4407
+Subway,Lalitpur,Nepal,Takeaway,Q3,2025-08-27,5,495,2475
+Subway,Pokhara,Nepal,Delivery,Q4,2025-08-28,17,978,16626
+Pizza Hut,Pokhara,Nepal,Delivery,Q4,2025-08-29,1,1260,1260
+Subway,Lalitpur,Nepal,Takeaway,Q3,2025-08-30,9,405,3645
+Dominos,Kathmandu,Nepal,Dine-in,Q1,2025-08-31,16,193,3088
+Dominos,Lalitpur,Nepal,Dine-in,Q4,2025-09-01,27,730,19710
+Subway,Bhaktapur,Nepal,Dine-in,Q4,2025-09-02,10,1210,12100
+KFC,Kathmandu,Nepal,Takeaway,Q2,2025-09-03,12,146,1752
+Pizza Hut,Kathmandu,Nepal,Delivery,Q2,2025-09-04,23,501,11523
+Burger King,Pokhara,Nepal,Takeaway,Q1,2025-09-05,4,1256,5024
+KFC,Lalitpur,Nepal,Delivery,Q2,2025-09-06,4,1135,4540
+Dominos,Kathmandu,Nepal,Dine-in,Q1,2025-09-07,19,900,17100
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q4,2025-09-08,21,1481,31101
+Burger King,Bhaktapur,Nepal,Dine-in,Q2,2025-09-09,8,665,5320
+Dominos,Kathmandu,Nepal,Takeaway,Q1,2025-09-10,19,614,11666
+Subway,Bhaktapur,Nepal,Dine-in,Q2,2025-09-11,22,930,20460
+Subway,Lalitpur,Nepal,Takeaway,Q4,2025-09-12,20,655,13100
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2025-09-13,3,736,2208
+Pizza Hut,Kathmandu,Nepal,Delivery,Q4,2025-09-14,17,1303,22151
+Burger King,Bhaktapur,Nepal,Dine-in,Q2,2025-09-15,13,1119,14547
+Burger King,Pokhara,Nepal,Delivery,Q2,2025-09-16,24,685,16440
+KFC,Bhaktapur,Nepal,Takeaway,Q4,2025-09-17,7,1186,8302
+Subway,Pokhara,Nepal,Delivery,Q1,2025-09-18,13,473,6149
+Subway,Lalitpur,Nepal,Dine-in,Q3,2025-09-19,7,1163,8141
+Dominos,Lalitpur,Nepal,Dine-in,Q4,2025-09-20,8,756,6048
+KFC,Lalitpur,Nepal,Dine-in,Q3,2025-09-21,26,1105,28730
+Subway,Lalitpur,Nepal,Takeaway,Q4,2025-09-22,14,1122,15708
+KFC,Pokhara,Nepal,Dine-in,Q4,2025-09-23,25,1370,34250
+Pizza Hut,Pokhara,Nepal,Dine-in,Q4,2025-09-24,16,1404,22464
+KFC,Pokhara,Nepal,Delivery,Q4,2025-09-25,12,827,9924
+Subway,Bhaktapur,Nepal,Delivery,Q2,2025-09-26,15,193,2895
+Burger King,Kathmandu,Nepal,Dine-in,Q4,2025-09-27,10,100,1000
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2025-09-28,19,1280,24320
+Pizza Hut,Kathmandu,Nepal,Delivery,Q2,2025-09-29,2,561,1122
+Subway,Bhaktapur,Nepal,Dine-in,Q1,2025-09-30,15,1113,16695
+KFC,Pokhara,Nepal,Takeaway,Q3,2025-10-01,4,280,1120
+Burger King,Bhaktapur,Nepal,Delivery,Q4,2025-10-02,4,1275,5100
+Subway,Lalitpur,Nepal,Dine-in,Q4,2025-10-03,13,942,12246
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q2,2025-10-04,24,116,2784
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q1,2025-10-05,24,820,19680
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2025-10-06,7,340,2380
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q2,2025-10-07,21,1259,26439
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2025-10-08,16,1106,17696
+KFC,Kathmandu,Nepal,Delivery,Q3,2025-10-09,1,798,798
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2025-10-10,22,1318,28996
+KFC,Kathmandu,Nepal,Dine-in,Q1,2025-10-11,1,732,732
+Burger King,Kathmandu,Nepal,Takeaway,Q4,2025-10-12,2,1162,2324
+KFC,Pokhara,Nepal,Dine-in,Q2,2025-10-13,14,728,10192
+Subway,Kathmandu,Nepal,Dine-in,Q1,2025-10-14,6,842,5052
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q1,2025-10-15,1,520,520
+Subway,Bhaktapur,Nepal,Dine-in,Q3,2025-10-16,22,963,21186
+Burger King,Pokhara,Nepal,Delivery,Q3,2025-10-17,13,900,11700
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2025-10-18,9,1200,10800
+Dominos,Pokhara,Nepal,Takeaway,Q2,2025-10-19,22,1376,30272
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q3,2025-10-20,1,737,737
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q4,2025-10-21,29,547,15863
+Burger King,Bhaktapur,Nepal,Takeaway,Q4,2025-10-22,9,386,3474
+Dominos,Bhaktapur,Nepal,Takeaway,Q4,2025-10-23,23,502,11546
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2025-10-24,27,927,25029
+Pizza Hut,Pokhara,Nepal,Takeaway,Q3,2025-10-25,21,162,3402
+Subway,Pokhara,Nepal,Delivery,Q4,2025-10-26,23,1047,24081
+KFC,Lalitpur,Nepal,Takeaway,Q3,2025-10-27,6,567,3402
+Dominos,Kathmandu,Nepal,Delivery,Q4,2025-10-28,16,421,6736
+Burger King,Lalitpur,Nepal,Takeaway,Q4,2025-10-29,8,1493,11944
+KFC,Bhaktapur,Nepal,Delivery,Q2,2025-10-30,8,504,4032
+Subway,Bhaktapur,Nepal,Dine-in,Q1,2025-10-31,14,575,8050
+Burger King,Pokhara,Nepal,Delivery,Q2,2025-11-01,15,1168,17520
+Burger King,Pokhara,Nepal,Dine-in,Q4,2025-11-02,11,610,6710
+Subway,Bhaktapur,Nepal,Takeaway,Q3,2025-11-03,13,1237,16081
+Pizza Hut,Lalitpur,Nepal,Delivery,Q1,2025-11-04,8,974,7792
+Pizza Hut,Pokhara,Nepal,Delivery,Q3,2025-11-05,6,1005,6030
+KFC,Pokhara,Nepal,Delivery,Q1,2025-11-06,27,572,15444
+Dominos,Bhaktapur,Nepal,Takeaway,Q2,2025-11-07,2,756,1512
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2025-11-08,13,316,4108
+Dominos,Pokhara,Nepal,Delivery,Q4,2025-11-09,17,1441,24497
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2025-11-10,12,527,6324
+Subway,Kathmandu,Nepal,Delivery,Q1,2025-11-11,11,1143,12573
+KFC,Bhaktapur,Nepal,Dine-in,Q4,2025-11-12,29,567,16443
+Pizza Hut,Pokhara,Nepal,Delivery,Q4,2025-11-13,27,380,10260
+KFC,Kathmandu,Nepal,Takeaway,Q4,2025-11-14,6,123,738
+Dominos,Bhaktapur,Nepal,Dine-in,Q2,2025-11-15,18,165,2970
+Subway,Lalitpur,Nepal,Takeaway,Q4,2025-11-16,27,931,25137
+Dominos,Pokhara,Nepal,Delivery,Q2,2025-11-17,23,837,19251
+KFC,Bhaktapur,Nepal,Takeaway,Q2,2025-11-18,10,1128,11280
+Burger King,Pokhara,Nepal,Dine-in,Q2,2025-11-19,2,410,820
+Burger King,Pokhara,Nepal,Dine-in,Q4,2025-11-20,7,869,6083
+Dominos,Lalitpur,Nepal,Dine-in,Q1,2025-11-21,1,420,420
+Subway,Kathmandu,Nepal,Dine-in,Q3,2025-11-22,11,408,4488
+Dominos,Lalitpur,Nepal,Dine-in,Q2,2025-11-23,22,946,20812
+Pizza Hut,Pokhara,Nepal,Takeaway,Q2,2025-11-24,8,762,6096
+Subway,Lalitpur,Nepal,Takeaway,Q4,2025-11-25,20,1402,28040
+Subway,Pokhara,Nepal,Dine-in,Q4,2025-11-26,13,680,8840
+Dominos,Lalitpur,Nepal,Delivery,Q2,2025-11-27,2,1319,2638
+Subway,Pokhara,Nepal,Delivery,Q2,2025-11-28,15,793,11895
+Burger King,Lalitpur,Nepal,Delivery,Q2,2025-11-29,9,486,4374
+KFC,Bhaktapur,Nepal,Takeaway,Q3,2025-11-30,27,701,18927
+Burger King,Lalitpur,Nepal,Takeaway,Q2,2025-12-01,22,759,16698
+Subway,Kathmandu,Nepal,Dine-in,Q2,2025-12-02,12,1003,12036
+KFC,Bhaktapur,Nepal,Dine-in,Q1,2025-12-03,2,261,522
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q3,2025-12-04,5,360,1800
+Dominos,Lalitpur,Nepal,Delivery,Q1,2025-12-05,11,786,8646
+Subway,Lalitpur,Nepal,Takeaway,Q4,2025-12-06,16,1351,21616
+Dominos,Pokhara,Nepal,Delivery,Q2,2025-12-07,27,475,12825
+KFC,Kathmandu,Nepal,Takeaway,Q4,2025-12-08,7,1497,10479
+Dominos,Lalitpur,Nepal,Dine-in,Q3,2025-12-09,3,1167,3501
+Subway,Kathmandu,Nepal,Dine-in,Q1,2025-12-10,17,1415,24055
+Subway,Pokhara,Nepal,Dine-in,Q1,2025-12-11,26,1320,34320
+Burger King,Kathmandu,Nepal,Delivery,Q3,2025-12-12,21,1198,25158
+Dominos,Bhaktapur,Nepal,Dine-in,Q2,2025-12-13,5,591,2955
+Dominos,Pokhara,Nepal,Dine-in,Q4,2025-12-14,28,1465,41020
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2025-12-15,7,644,4508
+Burger King,Kathmandu,Nepal,Dine-in,Q1,2025-12-16,6,798,4788
+Dominos,Bhaktapur,Nepal,Dine-in,Q2,2025-12-17,17,769,13073
+KFC,Bhaktapur,Nepal,Delivery,Q1,2025-12-18,17,724,12308
+KFC,Pokhara,Nepal,Takeaway,Q2,2025-12-19,12,1119,13428
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q4,2025-12-20,7,596,4172
+Burger King,Bhaktapur,Nepal,Dine-in,Q2,2025-12-21,18,855,15390
+KFC,Pokhara,Nepal,Delivery,Q4,2025-12-22,25,1288,32200
+Subway,Bhaktapur,Nepal,Delivery,Q4,2025-12-23,25,1358,33950
+Subway,Kathmandu,Nepal,Delivery,Q1,2025-12-24,20,1453,29060
+Burger King,Bhaktapur,Nepal,Delivery,Q3,2025-12-25,3,136,408
+Subway,Kathmandu,Nepal,Takeaway,Q3,2025-12-26,11,289,3179
+Pizza Hut,Pokhara,Nepal,Delivery,Q4,2025-12-27,29,597,17313
+Subway,Pokhara,Nepal,Dine-in,Q3,2025-12-28,15,636,9540
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q3,2025-12-29,24,249,5976
+Dominos,Pokhara,Nepal,Takeaway,Q1,2025-12-30,20,1305,26100
+Subway,Pokhara,Nepal,Delivery,Q2,2025-12-31,19,193,3667
+Subway,Lalitpur,Nepal,Takeaway,Q2,2026-01-01,19,1302,24738
+KFC,Kathmandu,Nepal,Takeaway,Q3,2026-01-02,14,1197,16758
+Dominos,Bhaktapur,Nepal,Dine-in,Q3,2026-01-03,19,180,3420
+Burger King,Bhaktapur,Nepal,Dine-in,Q1,2026-01-04,1,429,429
+Burger King,Pokhara,Nepal,Dine-in,Q1,2026-01-05,21,1145,24045
+Pizza Hut,Lalitpur,Nepal,Takeaway,Q4,2026-01-06,18,268,4824
+Subway,Pokhara,Nepal,Delivery,Q2,2026-01-07,23,104,2392
+Subway,Bhaktapur,Nepal,Takeaway,Q4,2026-01-08,4,122,488
+Subway,Pokhara,Nepal,Dine-in,Q1,2026-01-09,18,910,16380
+KFC,Lalitpur,Nepal,Dine-in,Q1,2026-01-10,8,995,7960
+Burger King,Pokhara,Nepal,Delivery,Q1,2026-01-11,8,1457,11656
+Subway,Lalitpur,Nepal,Delivery,Q4,2026-01-12,1,1189,1189
+Dominos,Lalitpur,Nepal,Dine-in,Q4,2026-01-13,11,538,5918
+Burger King,Pokhara,Nepal,Takeaway,Q1,2026-01-14,5,907,4535
+Dominos,Bhaktapur,Nepal,Takeaway,Q2,2026-01-15,26,1179,30654
+Dominos,Lalitpur,Nepal,Delivery,Q1,2026-01-16,18,619,11142
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q3,2026-01-17,9,1075,9675
+Pizza Hut,Lalitpur,Nepal,Delivery,Q4,2026-01-18,27,1407,37989
+KFC,Bhaktapur,Nepal,Dine-in,Q1,2026-01-19,2,230,460
+KFC,Bhaktapur,Nepal,Takeaway,Q1,2026-01-20,7,1151,8057
+KFC,Pokhara,Nepal,Takeaway,Q4,2026-01-21,18,467,8406
+Pizza Hut,Pokhara,Nepal,Takeaway,Q4,2026-01-22,2,1021,2042
+Subway,Bhaktapur,Nepal,Delivery,Q4,2026-01-23,1,1080,1080
+Burger King,Pokhara,Nepal,Takeaway,Q1,2026-01-24,28,1144,32032
+Burger King,Lalitpur,Nepal,Delivery,Q4,2026-01-25,11,850,9350
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q4,2026-01-26,13,205,2665
+KFC,Kathmandu,Nepal,Takeaway,Q2,2026-01-27,1,152,152
+KFC,Bhaktapur,Nepal,Takeaway,Q2,2026-01-28,9,956,8604
+Burger King,Lalitpur,Nepal,Takeaway,Q2,2026-01-29,18,499,8982
+Subway,Lalitpur,Nepal,Delivery,Q3,2026-01-30,19,1229,23351
+Subway,Lalitpur,Nepal,Dine-in,Q4,2026-01-31,15,1195,17925
+Subway,Lalitpur,Nepal,Delivery,Q4,2026-02-01,29,1053,30537
+Dominos,Bhaktapur,Nepal,Dine-in,Q1,2026-02-02,27,872,23544
+Pizza Hut,Pokhara,Nepal,Takeaway,Q3,2026-02-03,9,315,2835
+Burger King,Lalitpur,Nepal,Takeaway,Q2,2026-02-04,6,281,1686
+Dominos,Bhaktapur,Nepal,Takeaway,Q4,2026-02-05,22,1034,22748
+KFC,Bhaktapur,Nepal,Dine-in,Q3,2026-02-06,25,1254,31350
+Pizza Hut,Bhaktapur,Nepal,Delivery,Q2,2026-02-07,23,1375,31625
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q1,2026-02-08,3,186,558
+Subway,Kathmandu,Nepal,Takeaway,Q2,2026-02-09,25,783,19575
+KFC,Lalitpur,Nepal,Takeaway,Q3,2026-02-10,20,908,18160
+Dominos,Bhaktapur,Nepal,Takeaway,Q3,2026-02-11,10,1281,12810
+Burger King,Lalitpur,Nepal,Dine-in,Q1,2026-02-12,19,296,5624
+Pizza Hut,Pokhara,Nepal,Dine-in,Q4,2026-02-13,9,1132,10188
+Dominos,Kathmandu,Nepal,Delivery,Q1,2026-02-14,19,1099,20881
+Subway,Kathmandu,Nepal,Takeaway,Q4,2026-02-15,17,1288,21896
+KFC,Lalitpur,Nepal,Dine-in,Q3,2026-02-16,13,160,2080
+Pizza Hut,Kathmandu,Nepal,Dine-in,Q1,2026-02-17,26,1287,33462
+Dominos,Kathmandu,Nepal,Takeaway,Q2,2026-02-18,27,636,17172
+Pizza Hut,Bhaktapur,Nepal,Takeaway,Q4,2026-02-19,19,894,16986
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q4,2026-02-20,3,620,1860
+Pizza Hut,Kathmandu,Nepal,Takeaway,Q1,2026-02-21,27,1495,40365
+Burger King,Lalitpur,Nepal,Takeaway,Q1,2026-02-22,21,719,15099
+Subway,Kathmandu,Nepal,Takeaway,Q1,2026-02-23,9,1407,12663
+Dominos,Bhaktapur,Nepal,Dine-in,Q4,2026-02-24,23,1356,31188
+KFC,Bhaktapur,Nepal,Dine-in,Q3,2026-02-25,3,777,2331
+Dominos,Kathmandu,Nepal,Delivery,Q3,2026-02-26,12,1488,17856
+Subway,Kathmandu,Nepal,Delivery,Q2,2026-02-27,3,784,2352
+Dominos,Pokhara,Nepal,Takeaway,Q2,2026-02-28,20,1238,24760
+Subway,Pokhara,Nepal,Takeaway,Q3,2026-03-01,7,569,3983
+Pizza Hut,Lalitpur,Nepal,Dine-in,Q1,2026-03-02,15,1171,17565
+Dominos,Bhaktapur,Nepal,Delivery,Q1,2026-03-03,4,509,2036
+Burger King,Bhaktapur,Nepal,Dine-in,Q4,2026-03-04,9,190,1710
+Burger King,Bhaktapur,Nepal,Delivery,Q4,2026-03-05,19,196,3724
+Pizza Hut,Pokhara,Nepal,Dine-in,Q2,2026-03-06,23,1001,23023
+KFC,Lalitpur,Nepal,Takeaway,Q4,2026-03-07,10,330,3300
+Pizza Hut,Bhaktapur,Nepal,Dine-in,Q4,2026-03-08,9,1048,9432
+Subway,Pokhara,Nepal,Dine-in,Q2,2026-03-09,21,1393,29253
+Dominos,Lalitpur,Nepal,Delivery,Q4,2026-03-10,4,752,3008
